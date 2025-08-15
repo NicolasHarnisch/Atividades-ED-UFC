@@ -1,70 +1,70 @@
-![Linguagem](https://img.shields.io/badge/Linguagem-C-blue.svg)
-![Plataforma](https://img.shields.io/badge/Plataforma-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)
+![Language](https://img.shields.io/badge/Language-C-blue.svg)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)
 
-# Estrutura de Dados - UFC 🎓
+# Data Structures - UFC 🎓
 
-Este repositório contém os trabalhos práticos desenvolvidos na disciplina de **Estrutura de Dados** na Universidade Federal do Ceará (UFC), focados na implementação e aplicação de estruturas de dados fundamentais utilizando a linguagem C.
-
----
-
-### 📖 Sobre o Projeto
-
-O projeto central deste repositório é um **Sistema de Gestão para uma Loja de Surf**, uma aplicação de console desenvolvida para simular o controlo de inventário e vendas de uma loja. O objetivo é aplicar conceitos teóricos de estruturas de dados em um cenário prático, focando na eficiência de manipulação de dados, gestão de memória e modularidade do código.
+This repository contains the practical assignments developed for the **Data Structures** course at the Federal University of Ceará (UFC), focused on the implementation and application of fundamental data structures using the C language.
 
 ---
 
-### 🚀 Estruturas Implementadas
+### 📖 About the Project
 
-✅ **Lista Duplamente Encadeada (Produtos da Loja)**
-* Implementação de uma lista duplamente encadeada para armazenar o catálogo de produtos, ordenada por preço.
-* Suporta operações de inserção, remoção, busca e exibição de produtos.
-
-✅ **Pilhas (Gestão de Stock)**
-* Utilização de quatro pilhas distintas para gerir o stock de caixas para cada categoria de produto (Parafina, Leash, Quilha, Deck).
-* A lógica segue o princípio LIFO (Last-In, First-Out) para a gestão das caixas.
-
-✅ **Fila (Pedidos para Entrega)**
-* Implementação de uma fila para gerir os pedidos de entrega dos produtos vendidos, garantindo a ordem de chegada.
-* A lógica segue o princípio FIFO (First-In, First-Out) para processar as entregas.
+The central project in this repository is a **Management System for a Surf Shop**, a console application developed to simulate a store's inventory and sales control. The objective is to apply theoretical concepts of data structures in a practical scenario, focusing on efficient data manipulation, memory management, and code modularity.
 
 ---
 
-### 💻 Tecnologias e Conceitos
+### 🚀 Implemented Structures
 
-* **Linguagem:** C
-* **Conceitos Principais:** Listas Duplamente Encadeadas, Pilhas, Filas, Alocação Dinâmica de Memória (`malloc`, `free`), Ponteiros, `Structs` e Modularização de Código.
-* **Compilador:** GCC (MinGW no Windows)
+✅ **Doubly Linked List (Store Products)**
+* Implementation of a doubly linked list to store the product catalog, sorted by price.
+* Supports insertion, removal, search, and display operations for products.
+
+✅ **Stacks (Stock Management)**
+* Utilization of four distinct stacks to manage the stock of boxes for each product category (Wax, Leash, Fin, Deck).
+* The logic follows the LIFO (Last-In, First-Out) principle for managing the boxes.
+
+✅ **Queue (Delivery Orders)**
+* Implementation of a queue to manage delivery orders for sold products, ensuring arrival order.
+* The logic follows the FIFO (First-In, First-Out) principle for processing deliveries.
 
 ---
 
-### ⚙️ Como Executar
+### 💻 Technologies and Concepts
 
-Para compilar e executar o sistema de gestão, siga os passos abaixo.
+* **Language:** C
+* **Key Concepts:** Doubly Linked Lists, Stacks, Queues, Dynamic Memory Allocation (`malloc`, `free`), Pointers, `Structs`, and Code Modularization.
+* **Compiler:** GCC (MinGW on Windows)
 
-1.  **Clone o repositório:**
+---
+
+### ⚙️ How to Run
+
+To compile and run the management system, follow the steps below.
+
+1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/NicolasHarnisch/Activities-ED-UFC.git](https://github.com/NicolasHarnisch/Activities-ED-UFC.git)
+    git clone https://github.com/NicolasHarnisch/Activities-ED-UFC.git
     ```
 
-2.  **Navegue até a pasta do projeto:**
+2.  **Navigate to the project folder:**
     ```bash
-    cd nome-da-pasta-do-projeto
+    cd project-folder-name
     ```
 
-3.  **Compile os ficheiros C:**
-    O comando abaixo junta o programa principal com os módulos de cada estrutura de dados e cria um executável.
+3.  **Compile the C files:**
+    The command below links the main program with the modules for each data structure and creates an executable.
     ```bash
-    gcc main.c lista.c pilha.c fila.c -o gestao_loja.exe
+    gcc main.c list.c stack.c queue.c -o store_manager.exe
     ```
-    *(Nota: os nomes `lista.c`, `pilha.c`, `fila.c` são exemplos da modularização sugerida).*
+    *(Note: the names `list.c`, `stack.c`, `queue.c` are examples of the suggested modularization).*
 
-4.  **Execute o simulador:**
+4.  **Run the application:**
     ```bash
-    ./gestao_loja.exe
+    ./store_manager.exe
     ```
 
 ---
 
-### 📩 Contacto
+### 📩 Contact
 
-Caso tenha sugestões ou dúvidas, fique à vontade para abrir uma [*issue*](https://github.com/NicolasHarnisch/Atividades-ED-UFC/issues/new) ou entrar em contato!
+If you have any suggestions or questions, feel free to open an [*issue*](https://github.com/NicolasHarnisch/Atividades-ED-UFC/issues/new) or get in touch!
